@@ -11,12 +11,6 @@
     "test": "jest",
     "start": "npx serve src -p 3000"
   },
-  "jest": {
-    "reporters": [
-      "default",
-      "jest-junit"
-    ]
-  },
   "keywords": [],
   "author": "",
   "license": "ISC",
