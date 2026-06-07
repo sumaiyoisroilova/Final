@@ -1,0 +1,32 @@
+// Colors — source of truth for CSS custom properties
+$color-bg:         #fffbf9;
+$color-surface:    #ffffff;
+$color-primary:    #1a2b24;
+$color-accent:     #c97b6b;
+$color-text:       #2d3732;
+$color-text-muted: #6e7d75;
+$color-border:     #ebdcd6;
+
+// Typography
+$font-serif: "'Cormorant Garamond', Georgia, serif";
+$font-sans:  "'Raleway', 'Helvetica Neue', sans-serif";
+
+// Breakpoints
+$bp-tablet: 768px;
+$bp-mobile: 480px;
+
+// Spacing
+$space-2:  0.5rem;
+$space-4:  1rem;
+$space-6:  1.5rem;
+$space-8:  2rem;
+$space-12: 3rem;
+$space-16: 4rem;
+$space-24: 6rem;
+
+// Layout
+$content-default: 1200px;
+$content-narrow:  640px;
+
+// Transition
+$transition: all 0.35s cubic-bezier(0.25, 1, 0.5, 1);

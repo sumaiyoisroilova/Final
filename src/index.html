@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FLORAL Project</title>
+  <meta name="description" content="A beautiful floral studio celebrating nature's finest blooms through modern design." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="dist/style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="navbar__inner">
+      <a href="#hero" class="navbar__brand">FLORAL STUDIO</a>
+
+      <button class="navbar__toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="navbar__nav" aria-label="Main navigation">
+        <ul class="navbar__list">
+          <li class="navbar__item"><a class="navbar__link" href="#products">Products</a></li>
+          <li class="navbar__item"><a class="navbar__link" href="#about">Our Story</a></li>
+          <li class="navbar__item"><a class="navbar__link" href="#showcase">Showcase</a></li>
+          <li class="navbar__item"><a class="navbar__link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="hero__content">
+        <span class="hero__subtitle">Premium Floral Design</span>
+        <h1 class="hero__title">Elegance in<br> Every Petal</h1>
+        <p class="hero__text">We craft bespoke floral arrangements that turn ordinary moments into unforgettable memories.</p>
+        <div class="hero__actions">
+          <a href="#products" class="btn btn--primary">Explore Collection</a>
+          <a href="#about" class="btn btn--secondary">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="products-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Seasonal<br> Collections</h2>
+          <p class="section-subtitle">Freshly picked and uniquely arranged for any occasion</p>
+        </div>
+
+        <div class="products-grid">
+          <article class="product-card">
+            <div class="product-card__image-wrapper">
+              <div class="product-card__badge">Popular</div>
+              <div class="product-card__placeholder">Minimalist Bouquet</div>
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__title">White Serenity</h3>
+              <p class="product-card__price">$85.00</p>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__image-wrapper">
+              <div class="product-card__placeholder">Pastel Arrangement</div>
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__title">Blush Harmony</h3>
+              <p class="product-card__price">$95.00</p>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__image-wrapper">
+              <div class="product-card__placeholder">Bright Accents</div>
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__title">Autumn Glow</h3>
+              <p class="product-card__price">$110.00</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="about-section__inner">
+        <div class="about-section__content">
+          <span class="about-section__label">Since 2018</span>
+          <h2 class="about-section__title">Behind the<br> Blooms</h2>
+          <p class="about-section__text">Our studio goes beyond simple flower assembly. We study form, color theory, and longevity to deliver living art directly to your space. Every stem is inspected, every vase is chosen with intent.</p>
+          <p class="about-section__text">We partner exclusively with sustainable local growers to ensure top-tier quality and a lower carbon footprint.</p>
+        </div>
+
+        <div id="showcase" class="about-section__video-container">
+          <div class="video-preview">
+            <div class="video-preview__overlay"></div>
+            <button class="play-btn" id="openVideoBtn" aria-label="Play video overview" data-video-id="dQw4w9WgXcQ">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 5v14l11-7z"/>
+              </svg>
+            </button>
+            <span class="video-preview__caption">Watch Studio Tour</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="container container--narrow">
+        <div class="section-header">
+          <h2 class="section-title">Let's Create<br> Something Beautiful</h2>
+          <p class="section-subtitle">Drop us a line for custom orders, weddings, or events planning.</p>
+        </div>
+        <form class="contact-form" action="#" method="POST" autocomplete="off">
+          <div class="form-group">
+            <input type="text" id="form-name" class="form-input" placeholder=" " required />
+            <label for="form-name" class="form-label">Your Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="form-email" class="form-input" placeholder=" " required />
+            <label for="form-email" class="form-label">Email Address</label>
+          </div>
+          <div class="form-group">
+            <textarea id="form-message" class="form-input form-input--textarea" placeholder=" " required></textarea>
+            <label for="form-message" class="form-label">Project Details or Inquiry</label>
+          </div>
+          <button type="submit" class="btn btn--primary btn--block">Send Request</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__left">
+        <p class="footer__text">&#169; 2026 FLORAL STUDIO. All rights reserved.</p>
+        <p class="footer__text">Crafting moments across the city.</p>
+      </div>
+      <div class="footer__center">
+        <svg class="footer__logo" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="32" cy="32" r="8" fill="currentColor" opacity="0.85"/>
+          <ellipse cx="32" cy="18" rx="5" ry="10" fill="currentColor" opacity="0.7"/>
+          <ellipse cx="32" cy="46" rx="5" ry="10" fill="currentColor" opacity="0.7"/>
+          <ellipse cx="18" cy="32" rx="10" ry="5" fill="currentColor" opacity="0.7"/>
+          <ellipse cx="46" cy="32" rx="10" ry="5" fill="currentColor" opacity="0.7"/>
+        </svg>
+        <span class="footer__brand-name">Floral Studio</span>
+      </div>
+      <div class="footer__right">
+        <p class="footer__text">
+          <a href="mailto:hello@floralstudio.com" class="footer__link">hello@floralstudio.com</a>
+        </p>
+        <p class="footer__text">
+          <a href="tel:+15551234567" class="footer__link">(555) 123-4567</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="video-modal" id="videoModal" role="dialog" aria-hidden="true">
+    <div class="video-modal__overlay"></div>
+    <div class="video-modal__content">
+      <button class="video-modal__close" id="closeVideoBtn" aria-label="Close video modal">&times;</button>
+      <div class="video-modal__video-wrapper">
+        <div id="modalVideoPlayer"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

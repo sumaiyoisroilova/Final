@@ -1,0 +1,34 @@
+@media (max-width: 768px) {
+  .navbar__nav {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background-color: var(--color-primary);
+    z-index: -1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.35s ease;
+  }
+
+  .navbar--menu-open .navbar__nav {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .navbar__list {
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-6);
+  }
+
+  .navbar__link {
+    color: #fff;
+    font-size: var(--text-lg);
+    font-family: var(--font-serif);
+  }
+}

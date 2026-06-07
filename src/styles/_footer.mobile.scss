@@ -1,0 +1,11 @@
+@media (max-width: 768px) {
+  .footer__inner {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+    text-align: center;
+  }
+
+  .footer__right {
+    text-align: center;
+  }
+}

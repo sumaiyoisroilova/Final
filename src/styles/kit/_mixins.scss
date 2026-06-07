@@ -1,0 +1,28 @@
+@use 'variables' as *;
+
+@mixin respond-to($bp) {
+  @if $bp == mobile {
+    @media (max-width: #{$bp-mobile}) {
+      @content;
+    }
+  } @else if $bp == tablet {
+    @media (max-width: #{$bp-tablet}) {
+      @content;
+    }
+  }
+}
+
+@mixin flex-center($direction: row) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  @if $direction != row {
+    flex-direction: $direction;
+  }
+}
+
+@mixin container($max: $content-default) {
+  max-width: $max;
+  margin: 0 auto;
+  padding: 0 $space-8;
+}
